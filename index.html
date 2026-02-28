@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Francis web</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        body{
+          background-image: url(Hero\ images/Background2.jpg);
+          background-size: cover;
+    background-position: center;
+    height: 100vh;
+    margin: 0;
+}
+h1{
+    color: rgba(46, 91, 121, 0.678);
+}
+
+nav {
+    position: absolute;
+    top: 0;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 30px 80px;
+    z-index: 10;
+}
+
+.contact-info{
+    color: rgb(110, 129, 39);
+}
+    </style>
+</head>
+<body>
+
+    <div class="top-bar">
+        <div class="contact-info">
+            <span>Enquiry? 📞 +2348030955700</span>
+            <span>✉️ info@herosworld.org</span>
+        </div>
+    </div>
+
+    <header>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="Course.html">Courses</a>
+            <a href="Contact.html">Contact Us</a>
+            <button class="btn-start-top">Start Now</button>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Learn Digital Skills</h1>
+            <p>Go from absolute beginner to paid professional working on real life projects</p>
+            <button class="btn-register">Register and start now!</button>
+        </div>
+    </section>
+
+    <section class="features-bar">
+    <div class="feature-col">
+        <div class="icon-box"><i class="cloud-icon">☁️</i></div>
+        <span>Online Classes</span>
+    </div>
+    <div class="feature-col">
+        <div class="icon-box"><i class="monitor-icon">🖥️</i></div>
+        <span>Offline Classes</span>
+    </div>
+    <div class="feature-col">
+        <div class="icon-box"><i class="project-icon">💻</i></div>
+        <span>Project Based</span>
+    </div>
+    <div class="feature-col">
+        <div class="icon-box"><i class="cert-icon">🎓</i></div>
+        <span>Certificate</span>
+    </div>
+</section>
+
+<h2 class="main-title">Our Top Courses</h2>
+
+<section class="course-grid">
+    
+    <div class="course-card">
+        <div class="img-container">
+            <img src="/Hero images/Apps.jpg" alt="Web and Mobile Apps">
+        </div>
+        <div class="course-content">
+            <h3>Fullstack Development Training (React, Node, Express, MongoDB, Tailwind, Bootstrap, CSS, HTML 5)</h3>
+            <p>Become a fullstack developer with MongoDB, ExpressJS, ReactJS and NodeJS. Build Front Ends and Rest APIs in this complete course. We'll build front end with reactjs, build our API with NodeJS / ExpressJS and then our database with MongoDB and Mongoose.</p>
+        </div>
+        
+    </div>
+
+    <div class="course-card">
+        <div class="img-container">
+            <img src="/Hero images/Editing.jpg" alt="Video Editing">
+        </div>
+        <div class="course-content">
+            <h3>Video Editing Training With Adobe Premier Pro (N50,000)</h3>
+            <p>Learn professional video editing with adobe premier pro. Edit music videos, interviews, comedy skits, wedding videos, etc.</p>
+        </div>
+    </div>
+
+    <div class="course-card">
+        <div class="img-container">
+            <img src="/Hero images/Video.jpg" alt="Graphics Design">
+            <div class="img-overlay-icons">
+            </div>
+        </div>
+        <div class="course-content">
+            <h3>Graphics Design Training with CorelDraw, Photoshop and Illustrator (N50,000)</h3>
+            <p>Becoming a professional graphics designer. Master CorelDraw, Adobe Photoshop and Illustrator.</p>
+        </div>
+    </div>
+</section>
+
+<section class="testimonials">
+    <h2>Testimonies from past students</h2>
+    <div class="testimonial-slider-placeholder"></div>
+</section>
+
+<section class="cta-banner">
+    <div class="cta-content">
+        <span class="cta-icon">🎓</span>
+        <h3>Interested in becoming a pro?</h3>
+    </div>
+    <button class="btn-register-final">Register and Start Now!</button>
+</section>
+
+
+
+<footer class="main-footer">
+    <div class="footer-container">
+        <div class="footer-col about">
+            <h3>About us</h3>
+            <p>Heros World Technology offers professional training / services on Web Design / Development, Graphics Design, Video Editing, Mobile Apps Development, Digital Marketing and Motion Graphics. Our tools includes: HTML, CSS, Bootstrap, Javascript, ReactJS, NodeJS, Express, Firebase, MongoDB, ReactNative. We also offer training on Graphics Design using CorelDraw, Photoshop, Adobe Illustrator and InDesign. And also Train on Video Editing / Motion Graphics using Adobe Premier Pro and After Effect.</p>
+        </div>
+
+        <div class="footer-col links">
+            <h3>Quick Links</h3>
+            <ul>
+                <li><a href="#">Home</a></li>
+                <li><a href="#">Courses</a></li>
+                <li><a href="#">Contact Us</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-col recent">
+            <h3>Recent Courses</h3>
+            <div class="recent-item">
+                <div class="recent-text">
+                    <a href="#">Fullstack Development Training...</a>
+                    <span>🕒 June 17, 2024</span>
+                </div>
+                <img src="/Hero images/Apps.jpg" alt="Course thumb">
+            </div>
+            <div class="recent-item">
+                <div class="recent-text">
+                    <a href="#">Video Editing Training...</a>
+                    <span>🕒 December 3, 2020</span>
+                </div>
+                <img src="/Hero images/Editing.jpg" alt="Course thumb">
+            </div>
+            <div class="recent-item">
+                <div class="recent-text">
+                    <a href="#">Motion Graphics & VFX Training...</a>
+                    <span>🕒 December 3, 2020</span>
+                </div>
+                <img src="/Hero images/Video.jpg" alt="Course thumb">
+            </div>
+        </div>
+    </div>
+</footer>
+
+</body>
+</html>
